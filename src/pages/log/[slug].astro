@@ -3,6 +3,7 @@ import type { GetStaticPaths } from "astro";
 import { render } from "astro:content";
 import "../../styles/prose.css";
 import Base from "../../layouts/Base.astro";
+import CopyPrompt from "../../components/CopyPrompt.astro";
 import Signup from "../../components/Signup.astro";
 import Scoreboard from "../../components/Scoreboard.astro";
 import { getEntries, entryLabel, formatDate, type LogEntry } from "../../lib/log";
@@ -54,6 +55,7 @@ const { Content } = await render(entry);
     <div class="prose">
       <Content />
     </div>
+    <CopyPrompt />
 
     <section class="post-damage" aria-labelledby="damage-title">
       <h2 id="damage-title" class="post-damage-title">This entry's damage</h2>

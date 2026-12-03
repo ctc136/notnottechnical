@@ -1,0 +1,72 @@
+---
+// Adds a Copy button above every plain-text code block (```text) in a post, for starter prompts.
+// Without JavaScript the button never appears and the prompt can still be selected by hand.
+---
+
+<script>
+  const RESET_MS = 2500;
+
+  for (const pre of document.querySelectorAll<HTMLPreElement>('.prose pre[data-language="text"]')) {
+    const bar = document.createElement("div");
+    bar.className = "copy-bar";
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "button copy-button";
+    button.textContent = "Copy prompt";
+
+    // Announces the result to screen readers.
+    const status = document.createElement("span");
+    status.className = "copy-status";
+    status.setAttribute("role", "status");
+
+    let timer: number | undefined;
+    const show = (label: string, announcement: string) => {
+      button.textContent = label;
+      status.textContent = announcement;
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        button.textContent = "Copy prompt";
+        status.textContent = "";
+      }, RESET_MS);
+    };
+
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText((pre.textContent ?? "").trim());
+        show("Copied!", "Prompt copied");
+      } catch {
+        // Clipboard blocked: select the prompt so it's one tap away from copying.
+        window.getSelection()?.selectAllChildren(pre);
+        show("Selected, now copy it", "Couldn't copy. The prompt is selected, so you can copy it yourself.");
+      }
+    });
+
+    bar.append(button, status);
+    pre.before(bar);
+  }
+</script>
+
+<style is:global>
+  .copy-bar {
+    display: flex;
+  }
+
+  .prose .copy-bar + pre {
+    margin-top: 12px;
+  }
+
+  .copy-button {
+    min-height: 44px;
+    padding: 0 18px;
+  }
+
+  .copy-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>

@@ -84,6 +84,12 @@
   font-family: inherit;
 }
 
+/* Plain-text blocks (```text) hold starter prompts, so they wrap instead of scrolling. */
+.prose pre[data-language="text"] {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 /* Images run the full width of the column, framed like the cards. */
 .prose img {
   display: block;
@@ -104,6 +110,12 @@
   border: var(--border);
   border-radius: var(--radius);
   background: var(--card);
+}
+
+/* Phone screenshots: add class="phone-shot" so a tall screen doesn't tower over the text. */
+.prose img.phone-shot {
+  max-width: 320px;
+  margin-inline: auto;
 }
 
 /* Optional caption: put a line of *italic text* directly under the image. */
