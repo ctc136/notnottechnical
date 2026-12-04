@@ -118,6 +118,39 @@
   margin-inline: auto;
 }
 
+/* A row of phone screenshots: <figure class="phone-row"> with <img>s and a <figcaption>.
+   Side by side on wider screens; on phones the row swipes sideways. */
+.prose .phone-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+
+.prose .phone-row figcaption {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 639.98px) {
+  .prose .phone-row {
+    grid-template-columns: repeat(3, 72%);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
+
+  .prose .phone-row img {
+    scroll-snap-align: start;
+  }
+
+  .prose .phone-row figcaption {
+    position: sticky;
+    left: 0;
+    grid-column: 1;
+    width: calc(100vw - 2 * var(--gutter));
+  }
+}
+
 /* Optional caption: put a line of *italic text* directly under the image. */
 .prose img + em,
 .prose figcaption {

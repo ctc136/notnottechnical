@@ -60,7 +60,8 @@ To add a new tag, add it to `TAGS` in `src/config.ts` first.
   Their width and height are filled in for you at build time.
 - **Captions:** add a line of `*italic text*` directly under an image.
 - **Phone screenshots:** use an `<img class="phone-shot">` inside a `<figure>` (see entry 002) so
-  they show at phone size instead of the full column width.
+  they show at phone size instead of the full column width. For several at once, put them in
+  one `<figure class="phone-row">` (also in entry 002).
 - **Blockquotes** (`> like this`) render as a sticky note.
 - **Code blocks** get a white card and scroll sideways rather than wrapping. Use ` ```text ` for
   starter prompts; those wrap and get a Copy button.

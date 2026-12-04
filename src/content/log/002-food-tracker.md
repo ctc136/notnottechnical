@@ -32,6 +32,12 @@ First true test was the new McDonald's Home Alone Meal. The app counted the frie
 - A Trends tab: today's total against a goal, 7 and 30 day bar charts, weekly averages, logging streak
 - Push reminders when nothing has been logged for 6 waking hours, with quiet hours while I sleep and one reminder per gap
 
+<figure class="phone-row">
+  <img src="/images/food-tracker-log.jpg" width="780" height="1964" alt="The Log screen: a 'What did you eat?' box with a camera button, one-tap saved meal buttons like Standard breakfast and Turkey sandwich, today's total of 1,350 of 2,000 kcal, and today's three entries">
+  <img src="/images/food-tracker-trends.jpg" width="780" height="1688" alt="The Trends screen: a 19-day streak badge, today's total, and a 30-day bar chart of daily calories against a 2,000 kcal goal line, averaging 1,723 a day">
+  <img src="/images/food-tracker-meals.jpg" width="780" height="1688" alt="The Meals screen: seven saved meals, each with its calories, nicknames and how many times it was logged">
+  <figcaption>Log, Trends and Meals, filled with made-up meals (my real diet stays private).</figcaption>
+</figure>
 
 ## The tech stack
 
