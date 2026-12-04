@@ -59,8 +59,12 @@ To add a new tag, add it to `TAGS` in `src/config.ts` first.
 - **Keep images light:** they are served as-is, so export screenshots at about 1600px wide or less.
   Their width and height are filled in for you at build time.
 - **Captions:** add a line of `*italic text*` directly under an image.
+- **Phone screenshots:** use an `<img class="phone-shot">` inside a `<figure>` (see entry 002) so
+  they show at phone size instead of the full column width. For several at once, put them in
+  one `<figure class="phone-row">` (also in entry 002).
 - **Blockquotes** (`> like this`) render as a sticky note.
-- **Code blocks** get a white card and scroll sideways rather than wrapping.
+- **Code blocks** get a white card and scroll sideways rather than wrapping. Use ` ```text ` for
+  starter prompts; those wrap and get a Copy button.
 
 ### The scoreboard
 
@@ -123,7 +127,8 @@ scripts/               The favicon generator
 - **Fonts** (Space Grotesk, Inter, Kalam) are self-hosted through `@fontsource`.
 - **Share images** (1200x630) are drawn at build time for the home page and every post, using
   Satori and resvg.
-- **JavaScript:** the only client-side script is Vercel Analytics. Everything else is HTML and CSS.
+- **JavaScript:** Vercel Analytics, the wheel game and the Copy button on starter prompts. Everything
+  else is HTML and CSS.
 
 ## Lighthouse
 

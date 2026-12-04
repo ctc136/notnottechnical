@@ -31,6 +31,28 @@ console.log("hello, world");
 ![Describe the image for people who can't see it](/images/placeholder.svg)
 *Optional caption: a line of italics directly under the image.*
 
+## Starter prompt
+
+Want to build your own version? Paste this into your AI coding tool to get going.
+
+```text
+I want to build [the thing], and I'm not a developer. Help me plan it first, then build it in small steps.
+
+What it should do:
+- [the main features]
+
+Suggested stack: [what I used]. If something simpler would work, say so.
+
+How I want to work:
+1. Ask me questions one at a time, then write a short spec for me to approve.
+2. Build one step at a time, and tell me what you tested and what I should check.
+
+Watch out for these:
+- [what broke for me]
+
+Start with your first question.
+```
+
 ## What I learned
 
 Wrap it up, then tease the next entry.

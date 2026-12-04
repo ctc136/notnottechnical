@@ -84,6 +84,12 @@
   font-family: inherit;
 }
 
+/* Plain-text blocks (```text) hold starter prompts, so they wrap instead of scrolling. */
+.prose pre[data-language="text"] {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 /* Images run the full width of the column, framed like the cards. */
 .prose img {
   display: block;
@@ -104,6 +110,45 @@
   border: var(--border);
   border-radius: var(--radius);
   background: var(--card);
+}
+
+/* Phone screenshots: add class="phone-shot" so a tall screen doesn't tower over the text. */
+.prose img.phone-shot {
+  max-width: 320px;
+  margin-inline: auto;
+}
+
+/* A row of phone screenshots: <figure class="phone-row"> with <img>s and a <figcaption>.
+   Side by side on wider screens; on phones the row swipes sideways. */
+.prose .phone-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+
+.prose .phone-row figcaption {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 639.98px) {
+  .prose .phone-row {
+    grid-template-columns: repeat(3, 72%);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
+
+  .prose .phone-row img {
+    scroll-snap-align: start;
+  }
+
+  .prose .phone-row figcaption {
+    position: sticky;
+    left: 0;
+    grid-column: 1;
+    width: calc(100vw - 2 * var(--gutter));
+  }
 }
 
 /* Optional caption: put a line of *italic text* directly under the image. */

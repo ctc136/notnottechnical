@@ -23,8 +23,11 @@ not not technical. Static Astro site, posts in markdown, plain CSS, deployed by 
 
 - Copy `src/content/log/_template.md` to `src/content/log/NNN-short-slug.md`.
 - Allowed tags live in `TAGS` in `src/config.ts`; add one there before using it.
-- Post format: what I built, the tech stack, what broke, and tips or resources for others trying
-  it.
+- Post format: what I built, the tech stack, what broke, tips or resources for others trying it,
+  and a starter prompt.
+- **Starter prompt:** a copy-paste prompt in a ```text block that helps readers build their own
+  version, with the lessons from "what broke" baked in. Link the GitHub repo next to it only if
+  the repo is public; never mention private repos, and don't paste in their code, specs or URLs.
 - **Write outlines, not finished drafts.** Chris fills them in with his own voice. Tone is light,
   breezy and fun, not serious.
 - Images go in `public/images/`, exported at about 1600px wide or less.
