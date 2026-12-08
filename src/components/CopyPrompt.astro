@@ -1,10 +1,18 @@
 ---
 // Adds a Copy button above every plain-text code block (```text) in a post, for starter prompts.
-// Without JavaScript the button never appears and the prompt can still be selected by hand.
+// Long prompts start folded to a short peek with a "Show full prompt" toggle; Copy always copies
+// the whole thing. Without JavaScript nothing folds, the button never appears, and the prompt can
+// still be selected by hand.
 ---
 
 <script>
   const RESET_MS = 2500;
+  // Folded height, in ems of the prompt's own text (about 8 lines).
+  const PEEK_EM = 15;
+  // Only fold a prompt that's at least this much taller than the peek, so short ones stay open.
+  const FOLD_RATIO = 1.6;
+
+  let count = 0;
 
   for (const pre of document.querySelectorAll<HTMLPreElement>('.prose pre[data-language="text"]')) {
     const bar = document.createElement("div");
@@ -44,6 +52,37 @@
 
     bar.append(button, status);
     pre.before(bar);
+
+    // Fold long prompts down to a peek.
+    const peekPx = parseFloat(getComputedStyle(pre).fontSize) * PEEK_EM;
+    if (pre.offsetHeight < peekPx * FOLD_RATIO) continue;
+
+    pre.id ||= `starter-prompt-${++count}`;
+    const peek = document.createElement("div");
+    peek.className = "prompt-peek is-folded";
+    pre.before(peek);
+    peek.append(pre);
+
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "prompt-toggle";
+    toggle.setAttribute("aria-controls", pre.id);
+
+    const setFolded = (folded: boolean) => {
+      peek.classList.toggle("is-folded", folded);
+      toggle.setAttribute("aria-expanded", String(!folded));
+      toggle.textContent = folded ? "Show full prompt ↓" : "Show less ↑";
+    };
+    setFolded(true);
+
+    toggle.addEventListener("click", () => {
+      const folding = !peek.classList.contains("is-folded");
+      setFolded(folding);
+      // Folding a long prompt can leave you far below it; bring the top back into view.
+      if (folding && bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ block: "start" });
+    });
+
+    peek.after(toggle);
   }
 </script>
 
@@ -52,7 +91,8 @@
     display: flex;
   }
 
-  .prose .copy-bar + pre {
+  .prose .copy-bar + pre,
+  .prose .copy-bar + .prompt-peek {
     margin-top: 12px;
   }
 
@@ -68,5 +108,51 @@
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+
+  /* --- Peek: long prompts start folded with a fade at the bottom --- */
+
+  .prompt-peek {
+    position: relative;
+  }
+
+  .prompt-peek.is-folded pre {
+    max-height: 15em;
+    overflow: hidden;
+  }
+
+  /* The fade sits inside the card's border so the border and shadow stay crisp. */
+  .prompt-peek.is-folded::after {
+    content: "";
+    position: absolute;
+    right: 2px;
+    bottom: 2px;
+    left: 2px;
+    height: 5em;
+    border-radius: 0 0 var(--radius-small) var(--radius-small);
+    background: linear-gradient(rgb(255 255 255 / 0), var(--card) 85%);
+    pointer-events: none;
+  }
+
+  .prose .prompt-peek + .prompt-toggle {
+    margin-top: 10px;
+  }
+
+  .prompt-toggle {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 4px;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font: 600 1rem/1.2 var(--font-body);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+
+  .prompt-toggle:hover {
+    color: var(--ink-hover);
   }
 </style>
