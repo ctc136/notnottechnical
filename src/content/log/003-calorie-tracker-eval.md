@@ -12,7 +12,7 @@ scoreboard:
   whatDoesThatMean: 4
 ---
 
-In my last entry, I promised to find out how accurate my calorie tracker really is, and whether a cheaper AI model could do the job. So I figured out how to run my first eval and set up the battle. In one corner of the ring we had my tried and true Sonnet and in the other corner we had the small but mighty Haiku.
+In my last entry, I promised to find out how accurate my calorie tracker really is, and whether a cheaper AI model could do the job. So I ran my first eval and booked a fight. In one corner, my tried and true Sonnet. In the other, the small but mighty Haiku.
 
 Short version: the cheap model almost tied on accuracy, and the first mistake it caught was mine.
 
