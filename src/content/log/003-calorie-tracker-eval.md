@@ -6,7 +6,7 @@ summary: "My first AI eval: 12 meals, two Claude models, three tries each."
 tags: [ai-tools]
 draft: false
 scoreboard:
-  hours: 0
+  hours: 2
   shipped: 1
   broken: 3
   whatDoesThatMean: 4
