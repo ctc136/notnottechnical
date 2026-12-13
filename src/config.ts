@@ -4,12 +4,12 @@ export const SITE = {
   author: "Chris",
   tagline: "A dude trying hard to go from not technical to not not technical.",
   description:
-    "A public build log. Every other Sunday: what I built with AI, what broke, and what I learned fixing it.",
+    "A public build log. Every other Sunday(ish): what I built with AI, what broke, and what I learned fixing it.",
   location: "Pittsburgh",
   xHandle: "notnottechnical",
   githubRepo: "https://github.com/ctc136/notnottechnical",
   buttondownUsername: "NotNotTechnical",
-  cadence: "every other Sunday",
+  cadence: "every other Sunday(ish)",
 };
 
 /** The only tags a post may use. Add a tag here before using it in frontmatter. */

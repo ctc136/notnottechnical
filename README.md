@@ -1,7 +1,7 @@
 # notnottechnical.com
 
 A public build log by Chris, a dude trying hard to go from not technical to not not technical.
-Every other Sunday: what I built with AI, what broke, and what I learned fixing it.
+Every other Sunday(ish): what I built with AI, what broke, and what I learned fixing it.
 
 This repo is the whole site. It is a small static site built with [Astro](https://astro.build):
 posts are markdown files, styling is plain CSS, and it deploys to Vercel on every push to `main`.
