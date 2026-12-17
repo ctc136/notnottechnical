@@ -62,14 +62,25 @@ const jsonLd = article
       author: { "@type": "Person", name: SITE.author, url: new URL("/about", site).href },
       publisher: { "@type": "Organization", name: SITE.name, url: site.href },
     }
-  : {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      name: SITE.name,
-      description: SITE.description,
-      url: site.href,
-      author: { "@type": "Person", name: SITE.author },
-    };
+  : cleanPath === "/"
+    ? {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: SITE.name,
+        description: SITE.description,
+        url: site.href,
+        author: { "@type": "Person", name: SITE.author },
+      }
+    : {
+        // Every other page describes itself, not the whole site. Each one used to say it was the
+        // site at "/", which told Google the home page had several copies.
+        "@context": "https://schema.org",
+        "@type": cleanPath === "/log" ? "CollectionPage" : "WebPage",
+        name: title ?? SITE.name,
+        description,
+        url: canonical,
+        isPartOf: { "@type": "WebSite", name: SITE.name, url: site.href },
+      };
 ---
 
 <!doctype html>
