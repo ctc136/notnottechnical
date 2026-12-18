@@ -8,7 +8,7 @@ draft: false
 scoreboard:
   hours: 4
   shipped: 1
-  broken: 3
+  broken: 5
   whatDoesThatMean: 6
 ---
 
@@ -72,8 +72,6 @@ This game is still fun to revisit and play from time to time. AI capabilities ha
   </video>
   <figcaption>Original on the left, the remake on the right.</figcaption>
 </figure>
-
-**Play the original:** [ctc136.github.io/lakewalk](https://ctc136.github.io/lakewalk/)
 
 ## Tips and resources
 
