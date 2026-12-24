@@ -2,7 +2,7 @@
 title: "Does your city crush beers, 5Ks or both?"
 date: 2026-12-24
 entry: 5
-summary: "A one-page toy: pick your city, tip its beer bottle off the bar, and watch it fall through real public data into Fit, Fun or Both."
+summary: "A tiny web app: pick your city, tip its beer bottle off the bar, and watch it fall through real public data into Fit, Fun or Both."
 tags: [web, ai-tools, fails]
 draft: false
 scoreboard:
@@ -104,4 +104,4 @@ Start with your first question.
 
 - Passing every check isn't the same as being right. My gut caught the biggest bug, not a test
 - I was happy to see my own city, Pittsburgh, rightfully land on both: Fun and Fit!
-- Next up: Sharing this app for feedback with friends and strangers
+- Next up: Sharing this app for feedback with friends and strangers on the internet
