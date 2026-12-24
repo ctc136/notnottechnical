@@ -103,5 +103,5 @@ Start with your first question.
 ## What I learned
 
 - Passing every check isn't the same as being right. My gut caught the biggest bug, not a test
-- I was happy to see my own city, Pittsburgh, rightfully land on both- Fun and Fit!
+- I was happy to see my own city, Pittsburgh, rightfully land on both: Fun and Fit!
 - Next up: Sharing this app for feedback with friends and strangers
