@@ -5,7 +5,7 @@ title: "A clear, specific title"
 date: 2026-12-27 # publish date, YYYY-MM-DD
 entry: 4 # entry number, shown as "Entry #004"
 summary: "One line. Shows on cards, in search results and on the share image."
-tags: [web, ai-tools] # one or more of: web, hardware, ai-tools, fails, meta
+tags: [web, ai-tools] # one or more of: web, hardware, ai-tools, workflow-automations, fails, meta
 draft: true # set to false when you're ready to publish
 scoreboard:
   hours: 7.5 # hours spent on this entry's build

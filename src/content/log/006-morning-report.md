@@ -3,7 +3,7 @@ title: "I hired Claude as my marketing assistant"
 date: 2026-12-28
 entry: 6
 summary: "My first workflow automation post: how one boring ad report turned into a daily note, and where 20 years in marketing still had to step in."
-tags: [ai-tools, fails]
+tags: [ai-tools, workflow-automations]
 draft: false
 scoreboard:
   hours: 2

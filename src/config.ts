@@ -13,7 +13,7 @@ export const SITE = {
 };
 
 /** The only tags a post may use. Add a tag here before using it in frontmatter. */
-export const TAGS = ["web", "hardware", "ai-tools", "fails", "meta"] as const;
+export const TAGS = ["web", "hardware", "ai-tools", "workflow-automations", "fails", "meta"] as const;
 export type Tag = (typeof TAGS)[number];
 
 /** True once a "TODO" placeholder in SITE has been replaced with a real value. */

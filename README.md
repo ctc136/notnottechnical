@@ -44,7 +44,7 @@ message that names the file and the field.
 | `date` | yes | Publish date, `YYYY-MM-DD` |
 | `entry` | yes | Entry number. `3` shows as "Entry #003" |
 | `summary` | yes | One line. Used on cards, the meta description and the share image |
-| `tags` | yes | One or more of `web`, `hardware`, `ai-tools`, `fails`, `meta` |
+| `tags` | yes | One or more of `web`, `hardware`, `ai-tools`, `workflow-automations`, `fails`, `meta` |
 | `draft` | no | Defaults to `false`. Drafts only appear in `npm run dev` |
 | `scoreboard.hours` | no | Hours spent on this entry's build. Defaults to 0 |
 | `scoreboard.shipped` | no | Things shipped. Defaults to 0 |
