@@ -45,7 +45,8 @@ Here’s the whole loop. This post is about the first half, from Microsoft Ads t
 
 1. **7:00 AM:** Microsoft Ads emails yesterday’s report to my Gmail.
 2. **7:20 AM:** Claude Duet wakes up, goes into my inbox, opens the report, pulls out the numbers, synthesizes the data, drafts the update and pings me once it is ready.
-3. **Once I receive the draft:** I approve it, edit it or overrule it.
+3. **Once I receive the draft and any proposed campaign tweaks:** I approve, edit or overrule them.
+   - Once I approve a tweak, Claude goes into Microsoft Ads through my Chrome browser and makes the change itself. I stay on strategy, it does the clicking, and I get a lot of time back.
 4. **Before Noon:** the note and the chart go to my buddy in Slack with a push of a button.
 
 The note is short on purpose. Something like this:
