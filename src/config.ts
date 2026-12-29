@@ -7,6 +7,7 @@ export const SITE = {
     "A public build log. Every other Sunday(ish): what I built with AI, what broke, and what I learned fixing it.",
   location: "Pittsburgh",
   xHandle: "notnottechnical",
+  linkedinUrl: "https://www.linkedin.com/in/chris-collins-bb606a9/",
   githubRepo: "https://github.com/ctc136/notnottechnical",
   buttondownUsername: "NotNotTechnical",
   cadence: "every other Sunday(ish)",

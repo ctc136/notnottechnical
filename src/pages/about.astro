@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import AboutCard from "../components/AboutCard.astro";
 import Signup from "../components/Signup.astro";
 import HandArrow from "../components/HandArrow.astro";
+import { SITE } from "../config";
 ---
 
 <Base
@@ -70,6 +71,9 @@ import HandArrow from "../components/HandArrow.astro";
         of times I had to stop and ask <span class="highlight">"wait, what does that mean?"</span>{" "}
         The totals on the home page add themselves up from each entry. I don't get to fudge them.
       </p>
+
+      <h2>Want to connect?</h2>
+      <p>Find me on <a href={SITE.linkedinUrl}>LinkedIn</a>.</p>
 
       <p class="disclaimer">
         The opinions and projects shared here are my own and don't represent those of my employer.
