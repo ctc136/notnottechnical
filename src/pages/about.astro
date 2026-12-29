@@ -16,26 +16,54 @@ import { SITE } from "../config";
 
     <AboutCard level="h1">
       <p>
-        I'm {SITE.author}, a marketer with about 20 years in the business, a couple of kids, and a
-        passion for building.
+        Hey, I'm Chris Collins. A Pittsburgh-based marketer, Penn State grad, father of two, and proud
+        owner of a robot that celebrates Penguins goals.
       </p>
       <p>
-        I started building small things with AI in Feb 2026 and decided to start sharing my journey.
-        I'm not trying to become the next principal software engineer at Anthropic, just looking to
-        build, learn and share.
+        I've spent the last 20 years in marketing, working on everything from Vise-Grip pliers and
+        Rubbermaid trash cans to fishing rods at DICK'S Sporting Goods. I'm now leading small business
+        customer acquisition efforts at PNC.
       </p>
+      <p>
+        Along the way, I've managed multimillion-dollar marketing budgets, built and led countless
+        teams, launched products, and spent an unhealthy amount of time in Excel trying to figure out
+        if any of it was actually working.
+      </p>
+      <p>Then AI came along.</p>
 
-      <h2>What this is</h2>
+      <h2>From playing around to solving real problems</h2>
       <p>
-        A public build log. A guy trying hard to go from not technical to not not technical. Every
-        other Sunday(ish) I publish one entry: what I built with AI, what broke, and what I learned
-        fixing it.
+        In February 2026, I started experimenting with AI-assisted coding. A few months later, I'd
+        built a 3D video game, a calorie tracker, a hockey-loving robot, and a website that tells you
+        whether your city likes to exercise, drink beer, or both.
+      </p>
+      <p>All very important contributions to society.</p>
+      <p>
+        But somewhere along the way, I started wondering what I could do with these tools applied to
+        20 years of marketing experience.
       </p>
       <p>
-        I'm writing it in public for two reasons. Explaining a thing is the fastest way to find out
-        whether I actually understand it. And if you're starting from the same place I did, the
-        wrong turns are probably more useful to you than the wins.
+        Could I automate the tedious stuff? Build a team of AI agents to analyze marketing campaigns?
+        Give a small business owner the capabilities of an entire marketing department?
       </p>
+      <p>And where does human judgment still win?</p>
+
+      <h2>What you'll find here</h2>
+      <p>
+        Every other Sunday(ish), I share what I've built, what broke, what I learned, and how you can
+        try it yourself. Expect real-world workflow automations, AI experiments, and the occasional
+        completely unnecessary app.
+      </p>
+      <p>
+        For most of my career, if you'd asked me whether I was technical, I would've said no.
+      </p>
+      <p>
+        These days, I can build an app, connect APIs, automate workflows, run AI evaluations and
+        occasionally get a robot to dance.
+      </p>
+      <p>Am I technical?</p>
+      <p>I don't know.</p>
+      <p>But I'm definitely <strong>not not technical</strong>.</p>
 
       <h2>The scoreboard</h2>
       <p>
@@ -44,14 +72,11 @@ import { SITE } from "../config";
         The totals on the home page add themselves up from each entry. I don't get to fudge them.
       </p>
 
-      <h2>This site is homework too</h2>
-      <p>
-        I built this site as one of the projects, and the code is public. If you want to see how it
-        works, or how many tries it took, the <a href={SITE.githubRepo}>source is on GitHub</a>.
-      </p>
-      <p>
-        If you're on the same road, <a href="#bd-email">come along</a>. One email{" "}
-        {SITE.cadence}, and you can start with <a href="/log">the log</a>.
+      <h2>Want to connect?</h2>
+      <p>Find me on <a href={SITE.linkedinUrl}>LinkedIn</a>.</p>
+
+      <p class="disclaimer">
+        The opinions and projects shared here are my own and don't represent those of my employer.
       </p>
     </AboutCard>
 
@@ -69,6 +94,13 @@ import { SITE } from "../config";
 
   .about-page :global(.signup) {
     margin-top: 32px;
+  }
+
+  .disclaimer {
+    margin-top: 12px;
+    color: var(--text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.6;
   }
 
   @media (max-width: 639.98px) {
