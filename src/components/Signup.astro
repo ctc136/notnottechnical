@@ -17,7 +17,8 @@ const action = `https://buttondown.com/api/emails/embed-subscribe/${SITE.buttond
 <section id="subscribe" class:list={["signup", `signup-${variant}`]} aria-labelledby="signup-title">
   <div class="signup-copy">
     <h2 id="signup-title" class="signup-title">Follow along!</h2>
-    <p class="signup-pitch">Wins, faceplants, lessons. That's it.</p>
+    <p class="signup-pitch">Real workflows. Honest results. A few spectacular failures.</p>
+    <p class="signup-pitch">One email {SITE.cadence}.</p>
   </div>
   <form class="signup-form embeddable-buttondown-form" action={action} method="post">
     <label for="bd-email">Your email</label>
@@ -31,7 +32,7 @@ const action = `https://buttondown.com/api/emails/embed-subscribe/${SITE.buttond
     />
     <input type="hidden" name="embed" value="1" />
     <button class="button" type="submit">Count me in</button>
-    <p class="signup-fine">One email {SITE.cadence}. Unsubscribe anytime.</p>
+    <p class="signup-fine">Unsubscribe anytime.</p>
   </form>
 </section>
 
