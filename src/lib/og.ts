@@ -148,7 +148,7 @@ export function renderHomeOg(): Promise<Buffer> {
       ]),
       el(
         { marginTop: 26, fontSize: 30, lineHeight: 1.4, color: C.muted },
-        "Every other Sunday(ish): what I built with AI, what broke, and what I learned fixing it.",
+        "I've spent 20 years in marketing. Now I'm using AI to rethink how the work gets done.",
       ),
     ]),
   );

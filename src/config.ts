@@ -4,7 +4,7 @@ export const SITE = {
   author: "Chris",
   tagline: "A dude trying hard to go from not technical to not not technical.",
   description:
-    "A public build log. Every other Sunday(ish): what I built with AI, what broke, and what I learned fixing it.",
+    "I've spent 20 years in marketing. Now I'm using AI to rethink how the work gets done. Real workflows. Honest results. A few spectacular failures.",
   location: "Pittsburgh",
   xHandle: "notnottechnical",
   linkedinUrl: "https://www.linkedin.com/in/chris-collins-bb606a9/",
