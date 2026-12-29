@@ -23,10 +23,16 @@ const totals = totalScoreboard(entries);
         Going from <s class="strike">not technical</s> to{" "}
         <span class="highlight">not not technical.</span>
       </h1>
-      <p class="hero-intro">
-        I'm a marketer learning to build with AI, in public. Every other Sunday(ish) I write up what I
-        made, what broke, and what I figured out.
-      </p>
+      <div class="hero-intro">
+        <p>
+          I've spent 20 years in marketing. Now I'm using AI to rethink how the work gets done.
+        </p>
+        <p>
+          I build real-world automations, experiment with AI agents, and share what works, what
+          breaks, and when human judgment still wins.
+        </p>
+        <p>Occasionally, I build something completely ridiculous.</p>
+      </div>
     </div>
     <div class="hero-signup">
       <Signup variant="sticky" />
@@ -107,6 +113,9 @@ const totals = totalScoreboard(entries);
   }
 
   .hero-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
     max-width: 560px;
     color: var(--text-muted);
     font-size: 1.25rem;
